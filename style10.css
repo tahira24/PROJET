@@ -1,0 +1,55 @@
+
+.container {
+  position: relative;
+  width: 80%;
+  background: black;
+  border: 2px solid white;
+  padding: 20px;
+  margin: auto;
+  margin-bottom: 10px;
+}
+.c1{
+  border: 2px solid white;
+  height: 30px;
+  margin: 10px 0;
+}
+.c2{
+  position: absolute;
+  top: 80px;
+  right: 20px;
+  width: 60px;
+  height: calc(75% - 30px);
+  border: 1px solid white;
+}
+
+
+
+.class {
+  display: flex;
+  justify-content:flex-start;
+  gap: 5px;
+  margin-bottom: 20px;
+  margin-right: 400px;
+}
+.trois{
+  margin-top: 150px;
+}
+
+.class img {
+  width: 100px;
+  height: 90px;
+  border: 1px solid #fff;
+}
+
+.bouton {
+  padding: 10px 20px;
+  font-size: 16px;
+  color: white;
+  background: linear-gradient(to right, #ff5f6d, #ffc371,rgb(13, 231, 13),rgb(31, 31, 94));
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-right: 60%;
+}
+
+

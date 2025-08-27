@@ -1,0 +1,17 @@
+.container{
+    background-color: black;
+    width: 80%;
+    height: 30px;
+    margin: auto;
+    display: flex;
+    gap: 100px;
+    padding: 30px 0 15px 0
+
+}
+div a{ 
+    color: white;
+  text-decoration: none;
+  border: 2px solid rgb(193, 13, 13); 
+
+}
+    

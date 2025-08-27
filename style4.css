@@ -1,0 +1,42 @@
+.conteiner{
+    width: 80%;
+    margin: auto;
+    border: 1px solid black;
+    margin-bottom: 15px;
+}
+.c1{
+    background-color:rgb(240, 159, 7) ;
+    height: 40px;
+    margin: auto;
+}
+.c2{
+    background-color: blue;
+    height: 20px;
+    margin-bottom: 10px;
+}
+.c3{
+    background-color: red;
+    width: 90%;
+    margin: auto;
+    height: 400px;
+    margin-bottom: 10px;
+
+}
+.c4{
+    background-color:rgb(240, 159, 7) ;
+    height: 40px;
+    margin: auto;
+    
+
+}
+
+.c5{
+padding: 10px 40px;
+border-radius: 8px;
+text-decoration: none;
+font-weight: bold;
+color: blue;
+background: linear-gradient(to right, red, orange, yellow, lime, cyan, blue);
+margin-top: 10px;
+margin-right: 63%;
+}
